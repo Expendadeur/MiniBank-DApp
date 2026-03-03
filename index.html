@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MiniBank Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h1>MiniBank Pro</h1>
+    <button onclick="connectWallet()" class="connect-btn">
+        Connect Wallet
+    </button>
+</nav>
+
+<div class="main">
+
+    <div class="left-panel">
+        <div class="card balance-card">
+            <h2>Votre Solde</h2>
+            <p id="balance">0 ETH</p>
+        </div>
+
+        <div class="card">
+            <h3>Deposit</h3>
+            <input type="number" id="depositAmount" placeholder="Saisissez la valeur ETH">
+            <button onclick="deposit()">Déposer</button>
+        </div>
+
+        <div class="card">
+            <h3>Rétrait</h3>
+            <input type="number" id="withdrawAmount" placeholder="Saisissez la valeur ETH">
+            <button onclick="withdraw()">Retrait</button>
+        </div>
+
+        <div class="card">
+            <h3>Virement</h3>
+            <input type="text" id="transferAddress" placeholder="Address de Reception">
+            <input type="number" id="transferAmount" placeholder="Saisissez la valeur ETH">
+            <button onclick="transfer()">Virer</button>
+        </div>
+    </div>
+
+    <div class="right-panel">
+        <div class="card">
+            <h3>Transaction History</h3>
+            <div id="history" class="history"></div>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.6.2/dist/ethers.umd.min.js"></script>
+<script src="app_connecter.js"></script>
+
+</body>
+</html>
